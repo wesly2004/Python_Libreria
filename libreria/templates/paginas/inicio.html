@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block Titulo %}
+    Inicio
+{% endblock %}
+
+{% block Contenido %}
+    <div class="card">
+        <div class="card-header">Bienvenido a la Librería</div>
+        <div class="card-body">
+
+        
+            <h4 class="card-title">Explora nuestros libros</h4>
+            <p class="card-text">Aquí encontrarás una amplia variedad de libros para todos los gustos.</p>
+            <a href="{% url 'libros' %}" class="btn btn-primary">Ver Libros</a>
+        </div>
+    </div>
+    
+    <div class="card mt-3">
+        <div class="card-header">Últimos Libros Agregados</div>
+        <div class="card-body">
+            <p class="card-text">Descubre las últimas novedades en nuestra colección.</p>
+            <!-- Aquí podrías agregar un listado de los últimos libros -->
+        </div>
+    </div>
+    
+{% endblock %}
